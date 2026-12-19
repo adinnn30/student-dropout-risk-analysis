@@ -1,0 +1,32 @@
+{
+  "model_name": "Logistic Regression",
+  "threshold": 0.45,
+  "priority_threshold": 0.8,
+  "model_features": [
+    "Course",
+    "Application_mode",
+    "Tuition_fees_up_to_date",
+    "Debtor",
+    "Scholarship_holder",
+    "Gender",
+    "Displaced",
+    "Daytime_evening_attendance",
+    "Age_at_enrollment",
+    "Admission_grade",
+    "Previous_qualification_grade",
+    "Curricular_units_1st_sem_enrolled",
+    "Curricular_units_1st_sem_approved",
+    "Curricular_units_1st_sem_grade"
+  ],
+  "prediction_time_point": "Akhir semester 1 (data pendaftaran + hasil semester 1)",
+  "sklearn_version": "1.9.1",
+  "test_metrics": {
+    "Precision (Dropout)": 0.8043,
+    "Recall (Dropout)": 0.912,
+    "F1 (Dropout)": 0.8548,
+    "ROC-AUC": 0.9494,
+    "PR-AUC": 0.9459
+  },
+  "n_train": 2904,
+  "n_test": 726
+}

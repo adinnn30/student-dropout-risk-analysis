@@ -1,0 +1,795 @@
+student_id,course_name,dropout_probability,risk_tier
+3078,Informatics Engineering,1.0,Tinggi
+2240,Veterinary Nursing,1.0,Tinggi
+855,Informatics Engineering,1.0,Tinggi
+143,Management,0.9999,Tinggi
+2689,Informatics Engineering,0.9996,Tinggi
+929,Veterinary Nursing,0.9996,Tinggi
+1569,Oral Hygiene,0.9995,Tinggi
+2327,Informatics Engineering,0.9995,Tinggi
+2679,Agronomy,0.9994,Tinggi
+2968,Nursing,0.9994,Tinggi
+1862,Informatics Engineering,0.9993,Tinggi
+2364,Informatics Engineering,0.9992,Tinggi
+3336,Journalism and Communication,0.9992,Tinggi
+3574,Informatics Engineering,0.9991,Tinggi
+3825,Informatics Engineering,0.9991,Tinggi
+1558,Management,0.9991,Tinggi
+4312,Informatics Engineering,0.9991,Tinggi
+2248,Nursing,0.999,Tinggi
+2717,Oral Hygiene,0.9987,Tinggi
+1754,Informatics Engineering,0.9987,Tinggi
+2820,Journalism and Communication,0.9986,Tinggi
+4025,Oral Hygiene,0.9985,Tinggi
+65,Communication Design,0.9983,Tinggi
+3500,Agronomy,0.9982,Tinggi
+2361,Informatics Engineering,0.998,Tinggi
+976,Informatics Engineering,0.998,Tinggi
+1962,Nursing,0.9979,Tinggi
+359,Agronomy,0.9978,Tinggi
+2795,Management (evening attendance),0.9976,Tinggi
+943,Social Service,0.9974,Tinggi
+2435,Veterinary Nursing,0.9971,Tinggi
+2759,Agronomy,0.9967,Tinggi
+1988,Management (evening attendance),0.9965,Tinggi
+2705,Advertising and Marketing Management,0.9963,Tinggi
+71,Management,0.9962,Tinggi
+3591,Management,0.9961,Tinggi
+2208,Management,0.9958,Tinggi
+1255,Veterinary Nursing,0.9954,Tinggi
+527,Informatics Engineering,0.9951,Tinggi
+4186,Management (evening attendance),0.9951,Tinggi
+1564,Equinculture,0.9945,Tinggi
+90,Informatics Engineering,0.9941,Tinggi
+1243,Informatics Engineering,0.9933,Tinggi
+3968,Nursing,0.9929,Tinggi
+4382,Social Service,0.9926,Tinggi
+3397,Management,0.9924,Tinggi
+1718,Nursing,0.9913,Tinggi
+3329,Informatics Engineering,0.9912,Tinggi
+3516,Journalism and Communication,0.99,Tinggi
+3897,Communication Design,0.9895,Tinggi
+4172,Social Service,0.9888,Tinggi
+4414,Biofuel Production Technologies,0.9883,Tinggi
+2930,Nursing,0.9882,Tinggi
+764,Management,0.9878,Tinggi
+1249,Advertising and Marketing Management,0.9878,Tinggi
+2592,Basic Education,0.9873,Tinggi
+442,Equinculture,0.9872,Tinggi
+1770,Management,0.987,Tinggi
+2698,Advertising and Marketing Management,0.9869,Tinggi
+3357,Informatics Engineering,0.9833,Tinggi
+1437,Informatics Engineering,0.9819,Tinggi
+3690,Equinculture,0.9813,Tinggi
+2555,Informatics Engineering,0.9812,Tinggi
+3344,Informatics Engineering,0.981,Tinggi
+254,Journalism and Communication,0.9786,Tinggi
+3926,Management,0.977,Tinggi
+2451,Animation and Multimedia Design,0.9763,Tinggi
+3584,Management,0.976,Tinggi
+2301,Informatics Engineering,0.9745,Tinggi
+3934,Management,0.9708,Tinggi
+3611,Informatics Engineering,0.9705,Tinggi
+1714,Veterinary Nursing,0.9699,Tinggi
+3833,Communication Design,0.9696,Tinggi
+559,Tourism,0.9694,Tinggi
+2146,Equinculture,0.9653,Tinggi
+3638,Basic Education,0.9653,Tinggi
+3342,Advertising and Marketing Management,0.9639,Tinggi
+3721,Agronomy,0.9634,Tinggi
+153,Basic Education,0.9628,Tinggi
+4337,Journalism and Communication,0.9623,Tinggi
+1823,Management,0.9616,Tinggi
+4181,Basic Education,0.9585,Tinggi
+2185,Social Service,0.9584,Tinggi
+806,Management,0.9577,Tinggi
+441,Oral Hygiene,0.9568,Tinggi
+2726,Equinculture,0.9567,Tinggi
+1881,Informatics Engineering,0.9566,Tinggi
+3464,Basic Education,0.9566,Tinggi
+1534,Informatics Engineering,0.9558,Tinggi
+964,Informatics Engineering,0.9532,Tinggi
+3438,Management (evening attendance),0.9516,Tinggi
+3545,Management (evening attendance),0.9511,Tinggi
+17,Social Service,0.9492,Tinggi
+167,Agronomy,0.9486,Tinggi
+4296,Agronomy,0.9473,Tinggi
+2671,Informatics Engineering,0.9463,Tinggi
+970,Informatics Engineering,0.9458,Tinggi
+33,Management,0.9452,Tinggi
+1969,Basic Education,0.9436,Tinggi
+3195,Management (evening attendance),0.9416,Tinggi
+1582,Communication Design,0.9408,Tinggi
+1103,Basic Education,0.9407,Tinggi
+3780,Oral Hygiene,0.9397,Tinggi
+4038,Social Service,0.9381,Tinggi
+737,Journalism and Communication,0.9372,Tinggi
+368,Veterinary Nursing,0.9351,Tinggi
+2396,Journalism and Communication,0.9346,Tinggi
+2197,Management,0.9344,Tinggi
+4173,Management,0.9336,Tinggi
+2845,Management (evening attendance),0.9334,Tinggi
+1706,Informatics Engineering,0.9334,Tinggi
+2111,Veterinary Nursing,0.9311,Tinggi
+931,Management,0.9307,Tinggi
+3413,Management,0.9307,Tinggi
+3626,Social Service,0.9301,Tinggi
+1595,Management,0.9285,Tinggi
+2194,Informatics Engineering,0.9245,Tinggi
+1681,Informatics Engineering,0.9244,Tinggi
+1531,Agronomy,0.9241,Tinggi
+4065,Animation and Multimedia Design,0.9199,Tinggi
+925,Management (evening attendance),0.9198,Tinggi
+1896,Communication Design,0.9168,Tinggi
+2491,Journalism and Communication,0.9127,Tinggi
+562,Equinculture,0.9122,Tinggi
+3052,Management,0.9117,Tinggi
+4193,Basic Education,0.9116,Tinggi
+2564,Social Service,0.909,Tinggi
+187,Social Service,0.9088,Tinggi
+4082,Veterinary Nursing,0.9088,Tinggi
+3326,Animation and Multimedia Design,0.9086,Tinggi
+3524,Advertising and Marketing Management,0.9082,Tinggi
+4148,Veterinary Nursing,0.9062,Tinggi
+4199,Basic Education,0.9058,Tinggi
+2734,Social Service,0.9054,Tinggi
+842,Management,0.9052,Tinggi
+2783,Journalism and Communication,0.9017,Tinggi
+2107,Communication Design,0.9015,Tinggi
+2873,Management (evening attendance),0.9005,Tinggi
+2198,Communication Design,0.9,Tinggi
+4282,Veterinary Nursing,0.8995,Tinggi
+402,Tourism,0.8994,Tinggi
+2595,Management,0.8986,Tinggi
+2674,Management (evening attendance),0.8969,Tinggi
+2696,Nursing,0.8961,Tinggi
+2987,Basic Education,0.894,Tinggi
+3184,Informatics Engineering,0.8888,Tinggi
+2258,Agronomy,0.8883,Tinggi
+3367,Management (evening attendance),0.8855,Tinggi
+2109,Veterinary Nursing,0.8845,Tinggi
+1089,Basic Education,0.8839,Tinggi
+652,Veterinary Nursing,0.8836,Tinggi
+4162,Tourism,0.8809,Tinggi
+3595,Equinculture,0.8797,Tinggi
+46,Management (evening attendance),0.8779,Tinggi
+3633,Social Service,0.8745,Tinggi
+3074,Informatics Engineering,0.8743,Tinggi
+2588,Management,0.8736,Tinggi
+4171,Basic Education,0.8734,Tinggi
+1850,Tourism,0.8726,Tinggi
+2599,Veterinary Nursing,0.8718,Tinggi
+698,Tourism,0.8717,Tinggi
+3647,Veterinary Nursing,0.8674,Tinggi
+3452,Nursing,0.8594,Tinggi
+3544,Veterinary Nursing,0.8561,Tinggi
+3900,Management,0.8554,Tinggi
+1475,Informatics Engineering,0.8541,Tinggi
+838,Oral Hygiene,0.8528,Tinggi
+1960,Veterinary Nursing,0.852,Tinggi
+3285,Management (evening attendance),0.8511,Tinggi
+1162,Nursing,0.8503,Tinggi
+1772,Management,0.8491,Tinggi
+1065,Basic Education,0.8489,Tinggi
+2025,Management (evening attendance),0.8488,Tinggi
+2434,Informatics Engineering,0.8487,Tinggi
+1821,Veterinary Nursing,0.8471,Tinggi
+4403,Basic Education,0.8464,Tinggi
+2265,Basic Education,0.8462,Tinggi
+117,Social Service,0.842,Tinggi
+2266,Veterinary Nursing,0.8411,Tinggi
+4149,Management,0.839,Tinggi
+3716,Management,0.8388,Tinggi
+2342,Informatics Engineering,0.8386,Tinggi
+3742,Informatics Engineering,0.8383,Tinggi
+3160,Communication Design,0.8364,Tinggi
+643,Management,0.8362,Tinggi
+1104,Management,0.8361,Tinggi
+1468,Informatics Engineering,0.8347,Tinggi
+2289,Informatics Engineering,0.8345,Tinggi
+701,Veterinary Nursing,0.8336,Tinggi
+2413,Management (evening attendance),0.8334,Tinggi
+4276,Informatics Engineering,0.8329,Tinggi
+1784,Management,0.8285,Tinggi
+557,Management,0.8269,Tinggi
+1300,Tourism,0.8263,Tinggi
+192,Social Service (evening attendance),0.8257,Tinggi
+2152,Veterinary Nursing,0.8225,Tinggi
+2556,Informatics Engineering,0.8184,Tinggi
+331,Basic Education,0.8182,Tinggi
+1547,Journalism and Communication,0.818,Tinggi
+2223,Informatics Engineering,0.8122,Tinggi
+3610,Animation and Multimedia Design,0.8116,Tinggi
+2516,Informatics Engineering,0.8106,Tinggi
+2467,Informatics Engineering,0.8095,Tinggi
+2367,Animation and Multimedia Design,0.8061,Tinggi
+1885,Nursing,0.8036,Tinggi
+379,Basic Education,0.8026,Tinggi
+2833,Agronomy,0.8023,Tinggi
+2385,Informatics Engineering,0.8023,Tinggi
+2393,Management,0.799,Waspada
+3008,Management,0.7969,Waspada
+3615,Informatics Engineering,0.7965,Waspada
+4321,Management,0.796,Waspada
+4133,Veterinary Nursing,0.796,Waspada
+2489,Management,0.7945,Waspada
+1338,Management,0.7903,Waspada
+2235,Tourism,0.7895,Waspada
+836,Informatics Engineering,0.7886,Waspada
+1809,Informatics Engineering,0.7859,Waspada
+3156,Management,0.7803,Waspada
+2838,Management,0.7793,Waspada
+2568,Social Service (evening attendance),0.7779,Waspada
+808,Equinculture,0.7766,Waspada
+2536,Basic Education,0.7747,Waspada
+1073,Basic Education,0.7739,Waspada
+3385,Veterinary Nursing,0.7732,Waspada
+2373,Animation and Multimedia Design,0.7689,Waspada
+4154,Animation and Multimedia Design,0.7643,Waspada
+1786,Management,0.7639,Waspada
+2788,Advertising and Marketing Management,0.7596,Waspada
+110,Basic Education,0.7593,Waspada
+4235,Management,0.7575,Waspada
+4355,Management (evening attendance),0.7525,Waspada
+389,Basic Education,0.7522,Waspada
+1756,Informatics Engineering,0.7484,Waspada
+3617,Informatics Engineering,0.7476,Waspada
+1909,Basic Education,0.7469,Waspada
+3313,Communication Design,0.745,Waspada
+2481,Animation and Multimedia Design,0.7445,Waspada
+3241,Management (evening attendance),0.7429,Waspada
+4374,Social Service,0.7423,Waspada
+501,Veterinary Nursing,0.7422,Waspada
+3340,Advertising and Marketing Management,0.7418,Waspada
+2458,Management,0.7394,Waspada
+1463,Advertising and Marketing Management,0.7377,Waspada
+1828,Veterinary Nursing,0.7364,Waspada
+2369,Journalism and Communication,0.7345,Waspada
+4232,Management (evening attendance),0.7328,Waspada
+3390,Social Service,0.7327,Waspada
+1153,Management,0.7319,Waspada
+730,Advertising and Marketing Management,0.7314,Waspada
+363,Management,0.7306,Waspada
+1269,Management (evening attendance),0.729,Waspada
+3891,Basic Education,0.7241,Waspada
+1336,Basic Education,0.7236,Waspada
+3442,Advertising and Marketing Management,0.7216,Waspada
+3597,Agronomy,0.7208,Waspada
+638,Management (evening attendance),0.7182,Waspada
+3660,Veterinary Nursing,0.718,Waspada
+1971,Social Service,0.7177,Waspada
+242,Animation and Multimedia Design,0.7174,Waspada
+1455,Informatics Engineering,0.7163,Waspada
+2841,Veterinary Nursing,0.7153,Waspada
+1317,Veterinary Nursing,0.7149,Waspada
+4083,Tourism,0.7144,Waspada
+428,Management,0.7133,Waspada
+2602,Tourism,0.7128,Waspada
+1512,Management (evening attendance),0.712,Waspada
+2722,Management,0.7116,Waspada
+1795,Nursing,0.7096,Waspada
+1588,Informatics Engineering,0.7091,Waspada
+1196,Basic Education,0.7082,Waspada
+3941,Management,0.7081,Waspada
+2765,Management (evening attendance),0.705,Waspada
+4407,Communication Design,0.7036,Waspada
+2600,Basic Education,0.7034,Waspada
+646,Management,0.7002,Waspada
+2069,Basic Education,0.6997,Waspada
+503,Communication Design,0.6994,Waspada
+2209,Management,0.6943,Waspada
+1459,Advertising and Marketing Management,0.6905,Waspada
+3608,Animation and Multimedia Design,0.6887,Waspada
+2036,Nursing,0.6872,Waspada
+2773,Nursing,0.6846,Waspada
+1114,Management (evening attendance),0.6802,Waspada
+2347,Advertising and Marketing Management,0.6786,Waspada
+3462,Nursing,0.6785,Waspada
+4187,Veterinary Nursing,0.6749,Waspada
+2587,Management,0.6747,Waspada
+3604,Informatics Engineering,0.6723,Waspada
+4274,Veterinary Nursing,0.6709,Waspada
+2242,Management (evening attendance),0.6696,Waspada
+4144,Oral Hygiene,0.6673,Waspada
+678,Basic Education,0.6667,Waspada
+3120,Veterinary Nursing,0.6656,Waspada
+4125,Veterinary Nursing,0.6649,Waspada
+3086,Management,0.6641,Waspada
+1334,Social Service,0.6641,Waspada
+1689,Animation and Multimedia Design,0.6641,Waspada
+632,Basic Education,0.6639,Waspada
+1920,Advertising and Marketing Management,0.6586,Waspada
+2590,Basic Education,0.6577,Waspada
+495,Basic Education,0.6575,Waspada
+3212,Animation and Multimedia Design,0.6573,Waspada
+3769,Basic Education,0.6543,Waspada
+1536,Management (evening attendance),0.6541,Waspada
+3938,Tourism,0.6534,Waspada
+3193,Management,0.6515,Waspada
+1682,Journalism and Communication,0.6512,Waspada
+329,Basic Education,0.6477,Waspada
+118,Management,0.6449,Waspada
+4336,Management,0.6434,Waspada
+2196,Journalism and Communication,0.6432,Waspada
+20,Basic Education,0.6427,Waspada
+2304,Informatics Engineering,0.6392,Waspada
+1838,Nursing,0.6372,Waspada
+3268,Management (evening attendance),0.6349,Waspada
+1525,Animation and Multimedia Design,0.6344,Waspada
+3228,Veterinary Nursing,0.6343,Waspada
+3219,Social Service (evening attendance),0.6338,Waspada
+1032,Basic Education,0.6322,Waspada
+779,Basic Education,0.631,Waspada
+1429,Social Service,0.6306,Waspada
+2028,Animation and Multimedia Design,0.6302,Waspada
+2545,Agronomy,0.6264,Waspada
+403,Journalism and Communication,0.6255,Waspada
+1472,Agronomy,0.6179,Waspada
+2120,Animation and Multimedia Design,0.6176,Waspada
+3238,Advertising and Marketing Management,0.6176,Waspada
+2375,Equinculture,0.6172,Waspada
+852,Basic Education,0.6171,Waspada
+3561,Nursing,0.6144,Waspada
+1968,Veterinary Nursing,0.6138,Waspada
+2990,Tourism,0.613,Waspada
+325,Veterinary Nursing,0.6125,Waspada
+574,Management,0.6118,Waspada
+2157,Animation and Multimedia Design,0.6095,Waspada
+4236,Social Service,0.6083,Waspada
+1977,Nursing,0.6076,Waspada
+2191,Animation and Multimedia Design,0.6041,Waspada
+3895,Nursing,0.6037,Waspada
+4398,Basic Education,0.6037,Waspada
+467,Basic Education,0.603,Waspada
+2763,Social Service (evening attendance),0.6029,Waspada
+2723,Veterinary Nursing,0.6025,Waspada
+2237,Tourism,0.6004,Waspada
+306,Advertising and Marketing Management,0.6001,Waspada
+4267,Animation and Multimedia Design,0.5984,Waspada
+4203,Animation and Multimedia Design,0.598,Waspada
+4258,Advertising and Marketing Management,0.5967,Waspada
+383,Social Service,0.5963,Waspada
+63,Animation and Multimedia Design,0.5955,Waspada
+506,Nursing,0.5952,Waspada
+1990,Advertising and Marketing Management,0.5952,Waspada
+3123,Advertising and Marketing Management,0.5946,Waspada
+2686,Informatics Engineering,0.5939,Waspada
+1711,Management (evening attendance),0.5932,Waspada
+984,Management (evening attendance),0.5928,Waspada
+1775,Tourism,0.5925,Waspada
+3919,Advertising and Marketing Management,0.5898,Waspada
+1322,Basic Education,0.5896,Waspada
+3479,Social Service,0.5894,Waspada
+2810,Nursing,0.5894,Waspada
+762,Animation and Multimedia Design,0.587,Waspada
+391,Veterinary Nursing,0.587,Waspada
+3779,Veterinary Nursing,0.5822,Waspada
+1174,Management (evening attendance),0.58,Waspada
+3786,Agronomy,0.5792,Waspada
+1291,Informatics Engineering,0.5787,Waspada
+2243,Informatics Engineering,0.5767,Waspada
+4012,Management,0.5762,Waspada
+4089,Management (evening attendance),0.5757,Waspada
+1742,Tourism,0.5725,Waspada
+1149,Basic Education,0.5705,Waspada
+2729,Veterinary Nursing,0.5689,Waspada
+511,Communication Design,0.5682,Waspada
+2512,Nursing,0.5651,Waspada
+775,Veterinary Nursing,0.5648,Waspada
+1753,Communication Design,0.563,Waspada
+3543,Management (evening attendance),0.5626,Waspada
+531,Management,0.5622,Waspada
+1768,Tourism,0.5574,Waspada
+3092,Basic Education,0.5572,Waspada
+1327,Veterinary Nursing,0.5561,Waspada
+494,Veterinary Nursing,0.556,Waspada
+1955,Nursing,0.5559,Waspada
+1349,Veterinary Nursing,0.5555,Waspada
+1929,Communication Design,0.5494,Waspada
+151,Animation and Multimedia Design,0.5436,Waspada
+2471,Equinculture,0.5429,Waspada
+3902,Tourism,0.5425,Waspada
+1771,Basic Education,0.5405,Waspada
+1923,Basic Education,0.5381,Waspada
+1040,Basic Education,0.5373,Waspada
+4413,Communication Design,0.5362,Waspada
+171,Veterinary Nursing,0.5353,Waspada
+60,Animation and Multimedia Design,0.5344,Waspada
+2834,Advertising and Marketing Management,0.5306,Waspada
+2760,Agronomy,0.5301,Waspada
+2922,Social Service (evening attendance),0.5285,Waspada
+64,Communication Design,0.5268,Waspada
+4117,Veterinary Nursing,0.5252,Waspada
+3047,Veterinary Nursing,0.5211,Waspada
+2558,Animation and Multimedia Design,0.5204,Waspada
+1894,Animation and Multimedia Design,0.52,Waspada
+1401,Animation and Multimedia Design,0.5196,Waspada
+2669,Nursing,0.5187,Waspada
+1757,Animation and Multimedia Design,0.5173,Waspada
+928,Social Service (evening attendance),0.5161,Waspada
+1147,Animation and Multimedia Design,0.5124,Waspada
+1390,Veterinary Nursing,0.5121,Waspada
+2398,Journalism and Communication,0.5114,Waspada
+2282,Agronomy,0.5094,Waspada
+2322,Communication Design,0.5079,Waspada
+2630,Management (evening attendance),0.5078,Waspada
+1774,Agronomy,0.5057,Waspada
+592,Nursing,0.505,Waspada
+4145,Oral Hygiene,0.5045,Waspada
+909,Social Service,0.504,Waspada
+3936,Tourism,0.5022,Waspada
+4127,Veterinary Nursing,0.501,Waspada
+874,Oral Hygiene,0.5003,Waspada
+642,Management,0.5001,Waspada
+4365,Social Service,0.5001,Waspada
+345,Management,0.4997,Waspada
+1660,Animation and Multimedia Design,0.4973,Waspada
+1708,Management,0.4936,Waspada
+3832,Advertising and Marketing Management,0.4933,Waspada
+1090,Animation and Multimedia Design,0.4924,Waspada
+3407,Basic Education,0.4914,Waspada
+112,Management,0.4913,Waspada
+1603,Tourism,0.4898,Waspada
+2569,Management,0.4887,Waspada
+1751,Agronomy,0.4875,Waspada
+2897,Management (evening attendance),0.4865,Waspada
+1728,Equinculture,0.4839,Waspada
+3197,Agronomy,0.4831,Waspada
+1860,Management (evening attendance),0.4828,Waspada
+982,Management (evening attendance),0.4812,Waspada
+2213,Informatics Engineering,0.4778,Waspada
+3140,Basic Education,0.4777,Waspada
+3698,Tourism,0.4773,Waspada
+2939,Management (evening attendance),0.4752,Waspada
+720,Advertising and Marketing Management,0.4742,Waspada
+547,Informatics Engineering,0.4737,Waspada
+1325,Management,0.4729,Waspada
+2387,Journalism and Communication,0.472,Waspada
+3980,Journalism and Communication,0.47,Waspada
+1121,Social Service,0.4689,Waspada
+2658,Basic Education,0.4663,Waspada
+1844,Management,0.4646,Waspada
+1330,Veterinary Nursing,0.4625,Waspada
+1414,Journalism and Communication,0.4623,Waspada
+1593,Management,0.4602,Waspada
+1897,Veterinary Nursing,0.4584,Waspada
+4322,Management (evening attendance),0.4553,Waspada
+89,Management,0.4538,Waspada
+3232,Management,0.4523,Waspada
+128,Basic Education,0.4521,Waspada
+2584,Management (evening attendance),0.4519,Waspada
+176,Advertising and Marketing Management,0.4512,Waspada
+767,Equinculture,0.4507,Waspada
+2340,Informatics Engineering,0.4506,Waspada
+2777,Animation and Multimedia Design,0.4502,Waspada
+3180,Nursing,0.4473,Rendah
+4178,Veterinary Nursing,0.4472,Rendah
+392,Nursing,0.4456,Rendah
+2973,Veterinary Nursing,0.4438,Rendah
+545,Informatics Engineering,0.4414,Rendah
+1562,Equinculture,0.4407,Rendah
+437,Tourism,0.4372,Rendah
+1083,Communication Design,0.4362,Rendah
+1822,Nursing,0.4311,Rendah
+546,Management,0.4257,Rendah
+2860,Social Service (evening attendance),0.4243,Rendah
+376,Social Service (evening attendance),0.424,Rendah
+1578,Management (evening attendance),0.4224,Rendah
+3555,Advertising and Marketing Management,0.4198,Rendah
+1671,Management (evening attendance),0.4188,Rendah
+3842,Social Service,0.4179,Rendah
+2279,Communication Design,0.4178,Rendah
+4344,Nursing,0.4168,Rendah
+3908,Social Service,0.4146,Rendah
+594,Advertising and Marketing Management,0.4136,Rendah
+96,Informatics Engineering,0.4134,Rendah
+3512,Equinculture,0.4132,Rendah
+4285,Oral Hygiene,0.4128,Rendah
+3151,Equinculture,0.4093,Rendah
+2206,Informatics Engineering,0.4074,Rendah
+1279,Social Service (evening attendance),0.4064,Rendah
+2101,Journalism and Communication,0.4042,Rendah
+3557,Tourism,0.4024,Rendah
+53,Journalism and Communication,0.4023,Rendah
+2778,Advertising and Marketing Management,0.4014,Rendah
+3737,Informatics Engineering,0.3989,Rendah
+3076,Advertising and Marketing Management,0.3983,Rendah
+3441,Oral Hygiene,0.3975,Rendah
+2374,Advertising and Marketing Management,0.3971,Rendah
+3738,Tourism,0.3968,Rendah
+2442,Social Service (evening attendance),0.3948,Rendah
+2384,Agronomy,0.3913,Rendah
+3903,Management,0.3831,Rendah
+2446,Nursing,0.3827,Rendah
+3360,Management,0.3818,Rendah
+801,Communication Design,0.3814,Rendah
+833,Equinculture,0.3802,Rendah
+1734,Social Service (evening attendance),0.3777,Rendah
+3068,Nursing,0.3765,Rendah
+1425,Equinculture,0.3756,Rendah
+2216,Journalism and Communication,0.3733,Rendah
+4286,Management,0.3729,Rendah
+2825,Nursing,0.3724,Rendah
+1408,Journalism and Communication,0.3713,Rendah
+2998,Management,0.3689,Rendah
+3530,Nursing,0.3686,Rendah
+800,Basic Education,0.3679,Rendah
+3821,Agronomy,0.3678,Rendah
+1133,Management,0.3676,Rendah
+216,Oral Hygiene,0.3641,Rendah
+70,Tourism,0.3638,Rendah
+662,Nursing,0.3606,Rendah
+1504,Nursing,0.3596,Rendah
+1596,Advertising and Marketing Management,0.3589,Rendah
+1519,Animation and Multimedia Design,0.3569,Rendah
+614,Management,0.3545,Rendah
+1154,Nursing,0.3505,Rendah
+341,Veterinary Nursing,0.3488,Rendah
+2019,Tourism,0.3485,Rendah
+1271,Journalism and Communication,0.3478,Rendah
+3759,Veterinary Nursing,0.3469,Rendah
+2054,Nursing,0.3451,Rendah
+657,Social Service,0.3437,Rendah
+1499,Agronomy,0.3434,Rendah
+2878,Social Service (evening attendance),0.3421,Rendah
+1230,Veterinary Nursing,0.3421,Rendah
+548,Advertising and Marketing Management,0.3418,Rendah
+2869,Management,0.3413,Rendah
+2651,Nursing,0.3409,Rendah
+3159,Tourism,0.3396,Rendah
+998,Veterinary Nursing,0.3324,Rendah
+2882,Social Service,0.3309,Rendah
+380,Veterinary Nursing,0.3306,Rendah
+3930,Agronomy,0.33,Rendah
+1507,Management (evening attendance),0.33,Rendah
+3467,Management,0.3262,Rendah
+30,Nursing,0.3256,Rendah
+1377,Management,0.3256,Rendah
+3395,Management,0.3252,Rendah
+2239,Equinculture,0.3248,Rendah
+1587,Management,0.3242,Rendah
+1609,Journalism and Communication,0.3237,Rendah
+1156,Management,0.3229,Rendah
+1465,Tourism,0.321,Rendah
+620,Veterinary Nursing,0.3192,Rendah
+3509,Management,0.3191,Rendah
+784,Nursing,0.3161,Rendah
+2687,Management,0.3137,Rendah
+719,Management (evening attendance),0.3126,Rendah
+1428,Tourism,0.3125,Rendah
+365,Nursing,0.3108,Rendah
+1781,Advertising and Marketing Management,0.3108,Rendah
+4339,Advertising and Marketing Management,0.3104,Rendah
+1208,Agronomy,0.3099,Rendah
+549,Nursing,0.3088,Rendah
+819,Nursing,0.3087,Rendah
+3525,Management (evening attendance),0.3054,Rendah
+3652,Advertising and Marketing Management,0.3036,Rendah
+2365,Agronomy,0.2991,Rendah
+3532,Agronomy,0.2983,Rendah
+1471,Management,0.296,Rendah
+1597,Nursing,0.2958,Rendah
+849,Veterinary Nursing,0.2952,Rendah
+3114,Advertising and Marketing Management,0.2936,Rendah
+3925,Animation and Multimedia Design,0.2914,Rendah
+1921,Veterinary Nursing,0.287,Rendah
+3297,Nursing,0.2861,Rendah
+1580,Animation and Multimedia Design,0.2835,Rendah
+1807,Informatics Engineering,0.2826,Rendah
+3682,Management,0.2819,Rendah
+347,Social Service,0.2813,Rendah
+372,Management (evening attendance),0.2808,Rendah
+3405,Management (evening attendance),0.2805,Rendah
+2303,Management,0.2793,Rendah
+251,Communication Design,0.2762,Rendah
+610,Nursing,0.274,Rendah
+739,Animation and Multimedia Design,0.2734,Rendah
+1816,Agronomy,0.2732,Rendah
+4054,Communication Design,0.2732,Rendah
+3379,Management,0.2725,Rendah
+3592,Nursing,0.2712,Rendah
+4370,Nursing,0.2703,Rendah
+4393,Management,0.268,Rendah
+3330,Management,0.2667,Rendah
+4229,Social Service (evening attendance),0.2661,Rendah
+2747,Nursing,0.2649,Rendah
+656,Social Service,0.2641,Rendah
+3911,Journalism and Communication,0.2629,Rendah
+1212,Social Service,0.2616,Rendah
+2676,Tourism,0.2616,Rendah
+1658,Veterinary Nursing,0.2614,Rendah
+31,Agronomy,0.2612,Rendah
+3148,Nursing,0.2612,Rendah
+1145,Management,0.2606,Rendah
+3701,Communication Design,0.2604,Rendah
+2478,Tourism,0.2602,Rendah
+3203,Journalism and Communication,0.26,Rendah
+1738,Nursing,0.2594,Rendah
+3789,Agronomy,0.2585,Rendah
+1653,Management (evening attendance),0.2577,Rendah
+3811,Nursing,0.2536,Rendah
+3274,Nursing,0.2461,Rendah
+84,Tourism,0.2456,Rendah
+3551,Nursing,0.2446,Rendah
+935,Nursing,0.2435,Rendah
+4270,Communication Design,0.243,Rendah
+4238,Nursing,0.2383,Rendah
+2942,Oral Hygiene,0.2378,Rendah
+1993,Social Service (evening attendance),0.2374,Rendah
+1606,Agronomy,0.2372,Rendah
+2629,Management,0.2359,Rendah
+4134,Tourism,0.2351,Rendah
+2953,Advertising and Marketing Management,0.2351,Rendah
+26,Social Service,0.2328,Rendah
+3702,Management,0.2274,Rendah
+4275,Tourism,0.2257,Rendah
+578,Management (evening attendance),0.2247,Rendah
+4101,Oral Hygiene,0.2231,Rendah
+1119,Oral Hygiene,0.223,Rendah
+2710,Oral Hygiene,0.2225,Rendah
+2762,Social Service (evening attendance),0.2224,Rendah
+3427,Management,0.2221,Rendah
+22,Oral Hygiene,0.2218,Rendah
+823,Veterinary Nursing,0.22,Rendah
+465,Social Service,0.2167,Rendah
+3416,Nursing,0.2138,Rendah
+1458,Nursing,0.2126,Rendah
+382,Nursing,0.2103,Rendah
+1113,Nursing,0.2102,Rendah
+3283,Management,0.2101,Rendah
+2621,Communication Design,0.21,Rendah
+1602,Advertising and Marketing Management,0.2069,Rendah
+2832,Management,0.206,Rendah
+52,Nursing,0.2039,Rendah
+2635,Advertising and Marketing Management,0.2036,Rendah
+200,Nursing,0.2011,Rendah
+1348,Nursing,0.2,Rendah
+766,Management,0.1996,Rendah
+595,Agronomy,0.199,Rendah
+3559,Communication Design,0.1988,Rendah
+3042,Nursing,0.1968,Rendah
+3666,Agronomy,0.1965,Rendah
+4044,Nursing,0.1956,Rendah
+2106,Nursing,0.1952,Rendah
+542,Management,0.191,Rendah
+450,Tourism,0.1907,Rendah
+116,Nursing,0.19,Rendah
+4167,Management (evening attendance),0.1888,Rendah
+2901,Management (evening attendance),0.1881,Rendah
+2302,Communication Design,0.1859,Rendah
+3784,Nursing,0.1844,Rendah
+2492,Management,0.1839,Rendah
+2647,Communication Design,0.1812,Rendah
+3295,Nursing,0.18,Rendah
+3888,Social Service,0.1787,Rendah
+320,Nursing,0.1784,Rendah
+3099,Social Service,0.1781,Rendah
+816,Management,0.1757,Rendah
+997,Nursing,0.1756,Rendah
+3469,Management (evening attendance),0.1744,Rendah
+1185,Nursing,0.1741,Rendah
+1561,Biofuel Production Technologies,0.1731,Rendah
+1957,Social Service,0.1705,Rendah
+2092,Veterinary Nursing,0.1703,Rendah
+899,Tourism,0.1678,Rendah
+3451,Management (evening attendance),0.1674,Rendah
+1694,Management,0.1671,Rendah
+2559,Management,0.167,Rendah
+693,Tourism,0.166,Rendah
+1457,Management,0.1646,Rendah
+939,Journalism and Communication,0.1641,Rendah
+3155,Nursing,0.1634,Rendah
+3294,Nursing,0.1629,Rendah
+1488,Advertising and Marketing Management,0.1613,Rendah
+3001,Nursing,0.1612,Rendah
+241,Nursing,0.1584,Rendah
+583,Advertising and Marketing Management,0.1579,Rendah
+401,Communication Design,0.1571,Rendah
+4104,Management,0.1569,Rendah
+722,Tourism,0.1566,Rendah
+1505,Nursing,0.1565,Rendah
+3149,Management,0.1558,Rendah
+2784,Social Service,0.1557,Rendah
+2818,Management,0.1548,Rendah
+938,Management (evening attendance),0.1514,Rendah
+3134,Nursing,0.15,Rendah
+3175,Social Service,0.1499,Rendah
+3314,Tourism,0.1492,Rendah
+3027,Journalism and Communication,0.149,Rendah
+3109,Journalism and Communication,0.1484,Rendah
+28,Veterinary Nursing,0.1464,Rendah
+1666,Journalism and Communication,0.1459,Rendah
+455,Management,0.1457,Rendah
+773,Nursing,0.144,Rendah
+3654,Veterinary Nursing,0.1436,Rendah
+647,Social Service,0.1427,Rendah
+4192,Veterinary Nursing,0.142,Rendah
+3744,Veterinary Nursing,0.1414,Rendah
+507,Biofuel Production Technologies,0.141,Rendah
+1187,Nursing,0.1404,Rendah
+1397,Equinculture,0.1392,Rendah
+1830,Management,0.1381,Rendah
+810,Communication Design,0.1364,Rendah
+139,Nursing,0.1354,Rendah
+4219,Journalism and Communication,0.1354,Rendah
+3351,Social Service (evening attendance),0.1344,Rendah
+1315,Advertising and Marketing Management,0.1338,Rendah
+2324,Nursing,0.1333,Rendah
+3071,Advertising and Marketing Management,0.1319,Rendah
+2537,Equinculture,0.1311,Rendah
+2247,Nursing,0.1296,Rendah
+480,Social Service,0.1287,Rendah
+3127,Social Service,0.1277,Rendah
+4392,Nursing,0.1263,Rendah
+4116,Communication Design,0.1247,Rendah
+99,Veterinary Nursing,0.1229,Rendah
+350,Social Service (evening attendance),0.1223,Rendah
+2775,Nursing,0.1222,Rendah
+258,Communication Design,0.122,Rendah
+330,Veterinary Nursing,0.1206,Rendah
+2534,Equinculture,0.1203,Rendah
+2733,Nursing,0.1199,Rendah
+1612,Veterinary Nursing,0.1198,Rendah
+817,Communication Design,0.1197,Rendah
+4244,Communication Design,0.1184,Rendah
+2285,Communication Design,0.1179,Rendah
+287,Communication Design,0.1172,Rendah
+2468,Agronomy,0.1161,Rendah
+4088,Nursing,0.1156,Rendah
+2306,Communication Design,0.1155,Rendah
+1565,Veterinary Nursing,0.1139,Rendah
+4126,Nursing,0.1137,Rendah
+2371,Agronomy,0.1122,Rendah
+1287,Communication Design,0.1093,Rendah
+2420,Agronomy,0.1093,Rendah
+2829,Communication Design,0.1089,Rendah
+3892,Advertising and Marketing Management,0.1089,Rendah
+3417,Journalism and Communication,0.1077,Rendah
+4026,Management (evening attendance),0.1072,Rendah
+1337,Nursing,0.1045,Rendah
+404,Tourism,0.0982,Rendah
+4058,Agronomy,0.0974,Rendah
+2808,Advertising and Marketing Management,0.0964,Rendah
+484,Veterinary Nursing,0.0952,Rendah
+2916,Social Service (evening attendance),0.0932,Rendah
+2824,Advertising and Marketing Management,0.0928,Rendah
+2058,Veterinary Nursing,0.0921,Rendah
+3628,Journalism and Communication,0.0914,Rendah
+3841,Tourism,0.0913,Rendah
+2141,Nursing,0.0896,Rendah
+2876,Management,0.0893,Rendah
+3411,Advertising and Marketing Management,0.0889,Rendah
+3135,Nursing,0.0883,Rendah
+1433,Tourism,0.0879,Rendah
+2552,Communication Design,0.0851,Rendah
+2131,Veterinary Nursing,0.0827,Rendah
+1979,Veterinary Nursing,0.0801,Rendah
+1422,Management,0.0801,Rendah
+4073,Social Service,0.0797,Rendah
+1356,Veterinary Nursing,0.0797,Rendah
+1651,Nursing,0.078,Rendah
+1435,Nursing,0.0778,Rendah
+3402,Advertising and Marketing Management,0.0774,Rendah
+3061,Journalism and Communication,0.0766,Rendah
+1634,Social Service (evening attendance),0.0746,Rendah
+293,Agronomy,0.0739,Rendah
+1215,Nursing,0.0719,Rendah
+2628,Nursing,0.0715,Rendah
+1355,Social Service,0.0705,Rendah
+3470,Nursing,0.0697,Rendah
+2261,Advertising and Marketing Management,0.0694,Rendah
+1142,Management,0.0686,Rendah
+4066,Social Service (evening attendance),0.0661,Rendah
+4157,Nursing,0.0656,Rendah
+182,Management (evening attendance),0.0651,Rendah
+3887,Tourism,0.0626,Rendah
+4080,Advertising and Marketing Management,0.0617,Rendah
+3369,Nursing,0.0615,Rendah
+3816,Nursing,0.0584,Rendah
+644,Nursing,0.0416,Rendah
+2187,Communication Design,0.0386,Rendah
+1571,Social Service (evening attendance),0.0367,Rendah
+1036,Communication Design,0.032,Rendah
+4032,Animation and Multimedia Design,0.0184,Rendah
+2454,Animation and Multimedia Design,0.0157,Rendah
+279,Nursing,0.0157,Rendah
